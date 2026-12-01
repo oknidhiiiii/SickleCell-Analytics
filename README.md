@@ -77,11 +77,6 @@ npx http-server
 
 Once running, navigate to `http://localhost:8000` in your browser.
 
-## Project Ownership and Attribution
-
-- **Project Owner and Maintainer**: Nidhi Singh ([GitHub: @oknidhiiiii](https://github.com/oknidhiiiii))
-- **Project Type**: Personal Portfolio Project
-
 ### Context and Acknowledgments
 
 This project is maintained and presented by Nidhi Singh as part of a technical portfolio in clinical informatics and web application development. The analytical logic and reporting standards reflect operational requirements established by diagnostic laboratories, institutional screening committees, and medical camp coordinators involved in regional sickle cell and thalassemia prevention drives.
